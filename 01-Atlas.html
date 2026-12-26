@@ -1,0 +1,57 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>JIMNET · 01-Atlas</title><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline';img-src 'self' file: data:"><style>*{box-sizing:border-box}body{background:#e3ebed;color:#102f42;margin:0;font:27px/1.42 "Noto Sans",sans-serif;--a:#006855;--n:#0e3042;--e:#c7d7d9;--m:#506b75;--soft:#e4f5ef;--mint:#98e3cc;--mono:"Liberation Mono",monospace}
+main{display:flex;flex-direction:column;margin:auto;width:1200px;height:1500px;overflow:hidden;background:#f5f8f7}
+header{background:var(--n);color:white;padding:46px 64px 42px;border-top:10px solid #5bc3a7}
+.bar,footer,.spread{display:flex;justify-content:space-between;align-items:center;gap:15px}
+.bar{color:var(--mint);font:700 23px var(--mono);letter-spacing:2px}
+.brand{font:700 35px Montserrat,sans-serif;letter-spacing:4px;display:flex;align-items:center;gap:19px;color:white}
+.brand svg{width:86px;height:45px}h1,h2,p,pre{margin:0}h1{margin:42px 0 18px;font:normal 72px/1.11 "Liberation Serif",serif;letter-spacing:-2px}header p{color:#d7e6e9;font-size:29px;max-width:1030px}
+section{padding:44px 64px 0;flex:1;display:flex;flex-direction:column;gap:28px}footer{border-top:2px solid var(--e);padding:27px 0 40px;margin:36px 64px 0;color:#395766;font-size:22px}
+.line,.lab{font:700 22px/1.3 var(--mono);letter-spacing:1.2px;text-transform:uppercase;color:#426370}
+.line{color:var(--a)}.badge{display:inline-block;padding:6px 13px;border-radius:5px;background:var(--soft);color:var(--a);font:700 22px/1.24 var(--mono);letter-spacing:.6px;text-transform:uppercase}
+.bad{background:#fff0da;color:#924321}
+.nums,.pair{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}.nums>div{padding:0 0 16px;border-bottom:4px solid #87baa9}.nums b{display:block;font:700 59px/1.12 "Noto Sans";letter-spacing:-2px}.nums span{font-size:24px;color:#3f606d}
+.sheet{background:white;border:2px solid var(--e);border-radius:13px;overflow:hidden}
+table{width:100%;border-collapse:collapse;text-align:left;font-size:27px}
+th{padding:19px 25px;background:#e5eeef;color:#3e5f6c;font-size:23px}td{padding:14px 25px;border-top:2px solid #dae6e7}td:last-child,th:last-child{text-align:right}td:first-child{font-weight:700}tr.pick{background:#dcf3eb;box-shadow:inset 7px 0 var(--a)}td:nth-child(3){font-variant-numeric:tabular-nums}
+em{color:var(--a);font-style:normal;font-weight:700}b{font-weight:680}
+.note{background:#e1f2ed;border-left:8px solid #127260;padding:25px 30px;color:#154639;line-height:1.45}.note b{display:block;margin-bottom:4px;color:#065e4e;font-size:30px}
+.note.amber{background:#fcf0df;color:#5e3c27;border-color:#b26330}.note.amber b{color:#893c1d}
+.pair{grid-template-columns:1fr 1fr}.pad{padding:28px 32px}h2{font:normal 46px/1.18 'Liberation Serif',serif;letter-spacing:-.8px}
+.big{font:bold 55px/1.22 'Noto Sans';display:block;letter-spacing:-1.6px;margin:12px 0}.sub{color:var(--m);font-size:24px;margin-top:5px}.id{font:700 22px var(--mono);color:var(--a)}
+.item{padding:25px 30px;border-top:2px solid #d9e5e5}.item:first-child{border:0}.item .sub{margin-top:8px}.item b{font-size:31px}
+.pixel{display:flex;align-items:center;justify-content:center;height:155px;border:2px solid var(--e);margin:24px 0 7px;border-radius:7px}.pixel img{max-height:118px;height:115px;max-width:92%;object-fit:contain}
+.mono,code{font-family:var(--mono)}.file{font:22px var(--mono);color:#476570}.alt{border-top:2px solid var(--e);padding:18px 0 0;margin-top:16px}.alt code{font-size:27px;display:block;padding-top:6px}.hash{font:24px/1.4 var(--mono);overflow-wrap:anywhere;color:#144b52}
+.stack{display:flex;flex-direction:column;gap:10px}.sql{background:#112f41;padding:21px 28px;border-radius:9px;color:#ebf7f6;font:24px/1.4 var(--mono)}.sql span{color:#8fe2c9}
+.catalog{background:white;margin:25px auto;width:min(1200px,100%);padding:26px}.catalog a,footer a{color:var(--a);font-weight:650;text-decoration:none}.catalog table{font-size:17px}.catalog td{text-align:left;padding:10px}.catalog tr:target{background:#ddf3e9}
+
+@media screen and (max-width:1199px){
+ body{font-size:clamp(17px,2.3vw,26px);overflow-wrap:anywhere}
+ main{width:100%;height:auto;overflow:visible}
+ header{padding:24px 5% 26px}section{padding:25px 5% 0;gap:21px}
+ .bar,footer,.spread{flex-wrap:wrap;gap:10px}.bar,.line,.lab,.badge,.id{font-size:clamp(13px,1.8vw,20px);letter-spacing:.04em}
+ .brand{font-size:clamp(20px,3vw,34px);gap:10px}.brand svg{width:60px;height:auto}
+ h1{font-size:clamp(36px,6vw,68px);letter-spacing:-.02em;margin:26px 0 12px}
+ h2{font-size:clamp(27px,4vw,44px)}
+ header p,.item b,.note b{font-size:clamp(19px,2.5vw,28px)}
+ .sub,.nums span,.file,.alt code,.hash,.sql,footer{font-size:clamp(15px,2vw,23px)}
+ .big,.nums b{font-size:clamp(32px,5vw,54px)}
+ .pad,.item,.note,.sql{padding:17px 18px}
+ .nums,.pair{gap:14px}.pair>div,.nums>div,.stack>*{min-width:0}
+ .pixel{height:115px;margin:16px 0 8px}.pixel img{height:92px}
+ .sql{white-space:pre-wrap}.hash{word-break:break-all}
+ footer{margin:25px 5% 0;padding:18px 0 26px}
+ .sheet table{font-size:clamp(14px,2vw,24px)}
+ .sheet th,.sheet td{font-size:inherit;padding:10px 9px}
+ .catalog{margin:16px 0;padding:15px 5%;overflow:visible}
+}
+@media screen and (max-width:680px){
+ .pair{grid-template-columns:1fr}.nums{grid-template-columns:1fr 1fr}
+ .sheet th,.sheet td{padding:9px 4px;letter-spacing:0}
+ .catalog table,.catalog tbody,.catalog td,.catalog tr{display:block;width:auto}
+ .catalog thead{display:none}.catalog tr{padding:12px 0;border-top:2px solid var(--e)}
+ .catalog td{padding:2px 0;border:0}
+}
+
+</style><body><main id="p1"><header><div class="bar"><div class="brand"><svg viewBox="0 0 96 47" fill="none" aria-hidden="true"><path d="M4 23h52l20-7h8v5h8v5h-9v7h-8l-18-4H4Q-1 26 4 23M30 22l4-10h13l5 10" fill="#9ce5cf"/><path d="M40 13V5h6M2 38h48m9 0h15M19 45h31" stroke="#9ce5cf" stroke-width="3"/></svg>JIMNET</div><div>ATLAS &nbsp; / &nbsp; 01 of 04</div></div><h1>Military submarine atlas</h1><p>Which public figures can we compare, and which should stay blank?</p></header><section><div class="nums"><div><b>47</b><span>Profiles</span></div><div><b>26</b><span>Countries</span></div><div><b>91</b><span>Source records</span></div><div><b>28</b><span>Review notes</span></div></div>
+<div class="sheet"><table><thead><tr><th>Class or variant</th><th>Country</th><th>Length</th><th>Profile</th></tr></thead><tbody><tr class=""><td>TR-1700</td><td>Argentina</td><td>65 m</td><td class="id">AR1</td></tr><tr class=""><td>Collins</td><td>Australia</td><td>77.8 m</td><td class="id">AU1</td></tr><tr class="pick"><td>Tupi</td><td>Brazil</td><td>61 m</td><td class="id">BR2</td></tr><tr class=""><td>Victoria</td><td>Canada</td><td>70.3 m</td><td class="id">CA1</td></tr><tr class=""><td>Type 212A</td><td>Germany</td><td>56 m</td><td class="id">DE1</td></tr><tr class=""><td>Sōryū</td><td>Japan</td><td>84 m</td><td class="id">JP2</td></tr><tr class=""><td>Gotland</td><td>Sweden</td><td>62 m</td><td class="id">SE1</td></tr><tr class=""><td>Los Angeles</td><td>United States</td><td>109.73 m</td><td class="id">US1</td></tr></tbody></table></div>
+<div class="note"><b>Start with Brazil’s Tupi.</b>Two publications give different surface displacements. Can a clearer scan settle the disagreement?</div></section><footer>Atlas.html &nbsp; / &nbsp; Selected profiles · Lengths in metres<span class="line">01 / 04</span></footer></main></body></html>
